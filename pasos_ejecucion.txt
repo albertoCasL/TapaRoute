@@ -1,0 +1,17 @@
+PASOS EJECUCIÓN DEL PROYECTO
+
+Primera parte. Servidor:
+
+Nos situamos en la carpeta taparoute_api y ejecutamos los siguientes comandos:
+Estos solo los ejecutaremos si es la primera vez que ejecutamos el proyecto, para configurar la base de datos:
+1. eval "$(rbenv init -)"
+2. bundle install
+3. bundle exec rails db:setup
+Si ya tenemos configurada la base de datos, sólo ejecutamos éste:
+4. bundle exec rails server
+
+Segunda parte. Aplicación:
+Nos situamos en la carpeta taparoute_frontend y ejecutamos en navegador para que la ubicación funcione
+- flutter run -d chrome
+
+
